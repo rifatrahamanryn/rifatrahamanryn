@@ -4,7 +4,7 @@
 
 ### UI/UX & Product Designer
 
-**UI/UX Designer at Bdjobs · Founder, Ocean Design · Building PaikariHub**
+**UI/UX Designer @ Bdjobs · Founder, Ocean Design · Building PaikariHub**
 
 📍 Dhaka, Bangladesh
 
@@ -17,7 +17,7 @@
 
 ## About me
 
-I'm a UI/UX Designer at **Bdjobs Limited** (since February 2025), with **3+ years** of experience designing digital products. I build tools for small businesses, and I'm the founder of **Ocean Design**.
+I'm a UI/UX Designer @ **Bdjobs Limited** (since February 2025), with **3+ years** of experience designing digital products. I build tools for small businesses, and I'm the founder of **Ocean Design**.
 
 | Role | Organisation | Period |
 | --- | --- | --- |
