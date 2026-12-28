@@ -1,4 +1,4 @@
-<img alt="Rifat Rahaman — UI UX Designer @Bdjobs" src="./header-a.svg?v=2" width="100%">
+<img alt="Rifat Rahaman — UI UX Designer @Bdjobs" src="./header-anchor.svg" width="100%">
 
 <br>
 
