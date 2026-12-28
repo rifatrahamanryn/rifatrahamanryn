@@ -5,7 +5,7 @@
 ## Friendly on the surface.
 ## Precise underneath.
 
-I'm an Executive UI/UX Designer at **Bdjobs** (since February 2025), with 3+ years of experience. Previously Logic Lab and BDCalling. Founder of **Ocean Design**.
+I'm a UI/UX Designer at **Bdjobs** (since February 2025), with 3+ years of experience. Previously Logic Lab and BDCalling. Founder of **Ocean Design**.
 
 <br>
 
@@ -27,7 +27,7 @@ I'm an Executive UI/UX Designer at **Bdjobs** (since February 2025), with 3+ yea
 
 ### Experience
 
-**Bdjobs** · Executive UI/UX Designer · Feb 2025 — Present<br>
+**Bdjobs** · UI/UX Designer · Feb 2025 — Present<br>
 **Logic Lab** · Previously<br>
 **BDCalling** · Previously
 
