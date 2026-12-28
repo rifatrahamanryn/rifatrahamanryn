@@ -4,7 +4,7 @@
 
 ## Products people understand at a glance.
 
-Executive UI/UX Designer at **Bdjobs** since February 2025 — 3+ years designing clear, considered product experiences. Previously Logic Lab and BDCalling. Founder of **Ocean Design**.
+UI/UX Designer at **Bdjobs** since February 2025 — 3+ years designing clear, considered product experiences. Previously Logic Lab and BDCalling. Founder of **Ocean Design**.
 
 <br>
 
@@ -27,7 +27,7 @@ Currently designing and building.
 
 <sub>● &nbsp; EXPERIENCE</sub>
 
-**Bdjobs** — Executive UI/UX Designer · Feb 2025 — Present<br>
+**Bdjobs** — UI/UX Designer · Feb 2025 — Present<br>
 **Logic Lab** — Previously<br>
 **BDCalling** — Previously
 
