@@ -1,32 +1,99 @@
-<p align="center">
-  <img src="./name.svg" alt="Rifat Rahaman — Executive UI/UX Designer" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
+  <img alt="Rifat Rahaman — UI UX Designer @Bdjobs" src="./header-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <img src="./terminal.svg" alt="About Rifat Rahaman" width="100%" />
-</p>
+<br>
+<br>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rifatrahamanryn&theme=tokyonight&hide_border=true&background=0B1220" alt="GitHub streak stats" />
-</p>
+### I design calm, clear product experiences —
+### interfaces that feel considered, and quietly
+### do their job well.
 
-<p align="center">
-  <b>Executive UI/UX Designer at Bdjobs · Founder of Ocean Design</b><br/>
-  <sub>Building PaikariHub and TakaPal · Dhaka, Bangladesh</sub>
-</p>
+<br>
+
+Executive UI/UX Designer at Bdjobs since February 2025, with
+3+ years of experience. Previously at Logic Lab and BDCalling.
+Founder of Ocean Design.
+
+<br>
+<br>
 
 ---
 
-### About
+<br>
 
-I am an Executive UI/UX Designer at **Bdjobs** since February 2025, with **3+ years** of experience. Previously, I worked at **Logic Lab** and **BDCalling**.
+<sub>01 &nbsp;—&nbsp; NOW BUILDING</sub>
 
-I am the Founder of **Ocean Design** and am currently building **PaikariHub**, a free wholesale sourcing tool for Bangladeshi entrepreneurs, and **TakaPal**.
+### PaikariHub
 
-### Connect
+A free wholesale sourcing tool for Bangladeshi entrepreneurs.
 
-<p align="center">
-  <a href="https://www.behance.net/rifatrahamanryn"><img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
-  <a href="https://www.linkedin.com/in/rifatrahamanryn/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rifatrahamanryn.uxd@gmail.com"><img src="https://img.shields.io/badge/Email-rifatrahamanryn.uxd%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<br>
+
+### TakaPal
+
+Currently designing and building.
+
+<br>
+<br>
+
+---
+
+<br>
+
+<sub>02 &nbsp;—&nbsp; SELECTED WORK</sub>
+
+### Ocean Design
+
+Founder.
+
+<br>
+
+### [Behance ↗](https://www.behance.net/rifatrahamanryn)
+
+Selected design work and case studies.
+
+<br>
+<br>
+
+---
+
+<br>
+
+<sub>03 &nbsp;—&nbsp; EXPERIENCE</sub>
+
+<br>
+
+**Bdjobs** &nbsp;—&nbsp; Executive UI/UX Designer
+
+<sub>FEB 2025 — PRESENT</sub>
+
+<br>
+
+**Logic Lab**
+
+<sub>PREVIOUSLY</sub>
+
+<br>
+
+**BDCalling**
+
+<sub>PREVIOUSLY</sub>
+
+<br>
+<br>
+
+---
+
+<br>
+
+<sub>04 &nbsp;—&nbsp; CONTACT</sub>
+
+### Say hello
+
+[Behance](https://www.behance.net/rifatrahamanryn) &nbsp;&nbsp;·&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/rifatrahamanryn/) &nbsp;&nbsp;·&nbsp;&nbsp; [rifatrahamanryn.uxd@gmail.com](mailto:rifatrahamanryn.uxd@gmail.com)
+
+<br>
+<br>
