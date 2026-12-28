@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Rifat Rahaman — UI UX Designer at Bdjobs">
+  <circle cx="6" cy="42" r="5" fill="#C9A86A"/>
+  <text x="26" y="47" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="5" fill="#9A968E">UI / UX DESIGN</text>
+  <text x="1194" y="47" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="5" fill="#9A968E">3+ YEARS</text>
+  <text x="0" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="104" fill="#F2F0EB">Rifat</text>
+  <text x="176" y="268" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="104" fill="#F2F0EB">Rahaman<tspan fill="#C9A86A">.</tspan></text>
+  <line x1="0" y1="318" x2="1200" y2="318" stroke="#9A968E" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="0" y1="318" x2="72" y2="318" stroke="#C9A86A" stroke-width="2"/>
+  <text x="0" y="362" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#F2F0EB">UI UX Designer @Bdjobs</text>
+  <text x="1200" y="362" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#9A968E">Founder, Ocean Design</text>
+</svg>
