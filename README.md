@@ -1,4 +1,4 @@
-<img alt="Rifat Rahaman — UI UX Designer @Bdjobs" src="./header-blocks.svg" width="100%">
+<img alt="Rifat Rahaman — UI UX Designer @Bdjobs" src="./header-glow.svg" width="100%">
 
 <br>
 
@@ -7,11 +7,9 @@
 
 I'm a UI/UX Designer at **Bdjobs** (since February 2025), with 3+ years of experience. Previously Logic Lab and BDCalling. Founder of **Ocean Design**.
 
-I build products the way good things get built — piece by piece, every block in its place.
-
 <br>
 
-### <img alt="R" src="./mark-blocks.svg" width="20"> &nbsp;Now building
+### <img alt="" src="./mark-glow.svg" width="18"> &nbsp;Now building
 
 **PaikariHub** — a free wholesale sourcing tool for Bangladeshi entrepreneurs.
 
@@ -19,7 +17,7 @@ I build products the way good things get built — piece by piece, every block i
 
 <br>
 
-### <img alt="R" src="./mark-blocks.svg" width="20"> &nbsp;Selected work
+### <img alt="" src="./mark-glow.svg" width="18"> &nbsp;Selected work
 
 **Ocean Design** — Founder
 
@@ -27,7 +25,7 @@ I build products the way good things get built — piece by piece, every block i
 
 <br>
 
-### <img alt="R" src="./mark-blocks.svg" width="20"> &nbsp;Experience
+### <img alt="" src="./mark-glow.svg" width="18"> &nbsp;Experience
 
 **Bdjobs** · UI/UX Designer · Feb 2025 — Present<br>
 **Logic Lab** · Previously<br>
@@ -37,6 +35,6 @@ I build products the way good things get built — piece by piece, every block i
 
 ---
 
-### <img alt="R" src="./mark-blocks.svg" width="20"> &nbsp;Say hello
+### <img alt="" src="./mark-glow.svg" width="18"> &nbsp;Say hello
 
 [Behance](https://www.behance.net/rifatrahamanryn) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rifatrahamanryn/) &nbsp;·&nbsp; [rifatrahamanryn.uxd@gmail.com](mailto:rifatrahamanryn.uxd@gmail.com)
